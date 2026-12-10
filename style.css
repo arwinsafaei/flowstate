@@ -35,11 +35,11 @@ header a {
     color: #9297a5;
     font-size: 13px;
     text-decoration: none;
+    cursor: pointer;
 }
 
 header a:hover {
     color: #babfcd;
-    cursor: pointer;
 }
 
 header nav {
@@ -58,11 +58,11 @@ header button {
     font-family: inherit;
     font-size: 12px;
     font-weight: 500;
+    cursor: pointer;
 }
 
 header button:hover {
     background: #2c303b;
-    cursor: pointer;
 }
 
 main {
@@ -102,4 +102,55 @@ aside h2, section h2 {
     background-color: #111318;
     background-image: radial-gradient(#30343e 1px, transparent 1px);
     background-size: 20px 20px;
+}
+
+#console {
+    height: 180px;
+    flex-shrink: 0;
+    padding: 14px 16px;
+    background: #17191f;
+    border-top: 1px solid #292c35;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+#console h2 {
+    margin: 4px 0 0;
+}
+
+#console button {
+    margin-left: auto;
+    background: #22252e;
+    color: #d9dce5;
+    border: 1px solid #343844;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+#console button:hover {
+    background: #2c303b;
+}
+
+footer {
+    height: 30px;
+    flex-shrink: 0;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #17191f;
+    border-top: 1px solid #292c35;
+    color: #9297a5;
+    font-size: 11px;
+}
+
+footer a {
+    cursor: pointer;
+}
+
+footer a:hover {
+    color: #babfcd;
 }
