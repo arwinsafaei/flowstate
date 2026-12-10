@@ -1,32 +1,42 @@
 <!DOCTYPE html>
 <html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>flowstate</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
     <body>
-        <header>
+        <header id="topbar">
             <h1>flowstate</h1>
             <a>docs</a>
 
-            <button>new project</button>
-            <button>save</button>
-            <button>undo</button>
-            <button>redo</button>
-            <button>run</button>
+            <nav id="toolbar">
+                <button>new project</button>
+                <button>save</button>
+                <button>undo</button>
+                <button>redo</button>
+                <button>run</button>
+            </nav>
         </header>
 
         <main>
-            <aside>
+            <aside id="node-panel">
                 <h2>nodes</h2>
             </aside>
 
-            <section>
+            <section id="workspace">
                 <p>grid here</p>
             </section>
 
-            <aside>
+            <aside id="inspector">
                 <h2>inspector</h2>
             </aside>
         </main>
 
-        <section>
+        <section id="console">
             <h2>console</h2>
 
             <button>clear</button>
